@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://democratic.pages.dev/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -1033,6 +1033,12 @@
   <url>
     <loc>https://democratic.pages.dev/posts/178-%EA%B5%AD%EB%AC%B4%EC%B4%9D%EB%A6%AC%ED%95%B4%EC%9E%84%EA%B1%B4%EC%9D%98%EC%A0%95%EC%A1%B1%EC%88%98%EA%B8%B0%EC%A4%80%EA%B5%AC%EC%86%8D%EB%A0%A5%ED%97%8C%EB%B2%95%EC%A0%9C63%EC%A1%B0%EC%9E%AC%EC%A0%813%EB%B6%84%EC%9D%981%EB%B0%9C%EC%9D%98%EA%B3%BC%EB%B0%98%EC%88%98%EC%B0%AC%EC%84%B1</loc>
     <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://democratic.pages.dev/posts/179-%EA%B8%B4%EA%B8%89%EC%9E%AC%EC%A0%95%EA%B2%BD%EC%A0%9C%EB%AA%85%EB%A0%B9%EA%B8%B4%EA%B8%89%EB%AA%85%EB%A0%B9%EC%B0%A8%EC%9D%B4%EC%9A%94%EA%B1%B4%EA%B5%AD%ED%9A%8C%EC%8A%B9%EC%9D%B8%ED%9A%A8%EB%A0%A5%ED%97%8C%EB%B2%95%EC%A0%9C76%EC%A1%B0</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
