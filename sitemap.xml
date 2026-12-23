@@ -1042,4 +1042,10 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://democratic.pages.dev/posts/180-%EA%B5%AD%EB%AC%B4%EC%9C%84%EC%9B%90%EA%B5%AD%ED%9A%8C%EC%B6%9C%EC%84%9D%EC%9A%94%EA%B5%AC%EB%B0%A9%EB%B2%95%EB%8B%B5%EB%B3%80%EC%9D%98%EB%AC%B4%EB%8C%80%EB%A6%AC%EC%B6%9C%EC%84%9D%EA%B5%AD%ED%9A%8C%EB%B2%95%EC%A0%9C121%EC%A1%B0%ED%97%8C%EB%B2%95%EC%A0%9C62%EC%A1%B0</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
